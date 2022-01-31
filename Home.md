@@ -1,16 +1,25 @@
 Bases de datos que por cuestiones técnicas o de seguridad no se pueden registrar en Hypothe.is
 
-http://cirgrdb.biols.ac.cn/
+1. http://cirgrdb.biols.ac.cn/
 
-http://cpdb.molgen.mpg.de/
+2. http://cpdb.molgen.mpg.de/
 
-http://genolist.pasteur.fr/LegioList/
-http://genolist.pasteur.fr/Leproma/
-http://genolist.pasteur.fr/TubercuList/
-http://greencirc.cn/
-http://kraza.in/covidium/
-http://liaslight.lias.net/
-http://tassdb2.leibniz-fli.de/
-http://www.animalbase.org/
-http://www.peroxisomedb.org/
-https://www.ncbi.nlm.nih.gov/IEB/Research/Acembly/index.html?worm
+3. http://genolist.pasteur.fr/LegioList/
+
+4. http://genolist.pasteur.fr/Leproma/
+
+5. http://genolist.pasteur.fr/TubercuList/
+
+6. http://greencirc.cn/
+
+7. http://kraza.in/covidium/
+
+8. http://liaslight.lias.net/
+
+9. http://tassdb2.leibniz-fli.de/
+
+10. http://www.animalbase.org/
+
+11. http://www.peroxisomedb.org/
+
+12. https://www.ncbi.nlm.nih.gov/IEB/Research/Acembly/index.html?worm
